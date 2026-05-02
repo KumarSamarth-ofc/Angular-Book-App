@@ -1,0 +1,22 @@
+<div class="form-container">
+  <h2>Add New Book</h2>
+
+  <form (ngSubmit)="addBook()">
+    <input 
+      type="text"
+      placeholder="Book Name"
+      [(ngModel)]="book.name"
+      name="name"
+      required
+    />
+
+    <textarea 
+      placeholder="Description"
+      [(ngModel)]="book.description"
+      name="description"
+      required
+    ></textarea>
+
+    <button type="submit">Add Book</button>
+  </form>
+</div>
